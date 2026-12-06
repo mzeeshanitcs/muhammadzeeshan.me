@@ -69,6 +69,7 @@
     ],
     "subjectOf": [
       {"@type": "NewsArticle", "headline": "The Decision Layer: How Muhammad Zeeshan Is Bringing Clear Rules to AI Fraud Prevention in Digital Payments", "datePublished": "2026-11-26", "publisher": {"@type": "Organization", "name": "International Business Times Singapore"}, "url": "https://www.ibtimes.sg/decision-layer-how-muhammad-zeeshan-bringing-clear-rules-ai-fraud-prevention-digital-payments-96699"},
+      {"@type": "Article", "headline": "Two Authorizations, One Vault: How Tokenization and 3DS2 Protect Card Payments on a Travel Booking", "datePublished": "2026-10-23", "author": {"@type": "Person", "name": "Nanne Parmar"}, "publisher": {"@type": "Organization", "name": "Finextra"}, "url": "https://www.finextra.com/blogposting/33269/two-authorizations-one-vault-how-tokenization-and-3ds2-protect-card-payments-on-a-travel-booking"},
       {"@type": "NewsArticle", "headline": "Zero Trust Before Launch: How One Lead Engineer Secures a Platform Used by 150,000 Advisors", "datePublished": "2026-10-16", "publisher": {"@type": "Organization", "name": "TechBullion"}, "url": "https://techbullion.com/zero-trust-before-launch-how-one-lead-engineer-secures-a-platform-used-by-150000-advisors/"}
     ]
   }
@@ -770,6 +771,22 @@ dialog.search::backdrop{background:rgba(11,18,16,.5);backdrop-filter:blur(3px)}
   .story,.story+.story{padding:28px 0;border-left:0}
 }
 
+/* Media: three stories */
+.press{grid-template-columns:repeat(3,1fr)}
+.story,.story+.story{padding:34px 28px 30px}
+.story:first-child{padding-left:0}
+.story:last-child{padding-right:0}
+.outlet.fx b{background:#00539B}
+@media (max-width:1100px){
+  .press{grid-template-columns:1fr 1fr}
+  .story:nth-child(3){grid-column:1/-1;border-left:0;padding-left:0;padding-right:0}
+}
+@media (max-width:900px){
+  .press{grid-template-columns:1fr}
+  .story,.story+.story,.story:nth-child(3){padding:28px 0;border-left:0}
+}
+.press .acts{flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:4px}
+
 .h3,.p{display:block}
 
 </style>
@@ -857,7 +874,7 @@ dialog.search::backdrop{background:rgba(11,18,16,.5);backdrop-filter:blur(3px)}
       <div class="creds anim" style="--d:580ms">
         <button type="button" data-detail="rec-ieee"><svg width="17" height="17"><use href="#i-check"/></svg>IEEE Senior Member</button>
         <button type="button" data-detail="rec-scrs"><svg width="17" height="17"><use href="#i-check"/></svg>SCRS Distinguished Fellow</button>
-        <button type="button" data-detail="cert-pmp"><svg width="17" height="17"><use href="#i-check"/></svg>PMP® Certified</button><button type="button" data-detail="press-ibt"><svg width="17" height="17"><use href="#i-check"/></svg>Featured in IBTimes &amp; TechBullion</button>
+        <button type="button" data-detail="cert-pmp"><svg width="17" height="17"><use href="#i-check"/></svg>PMP® Certified</button><button type="button" data-detail="press-ibt"><svg width="17" height="17"><use href="#i-check"/></svg>Featured in IBTimes, Finextra &amp; TechBullion</button>
         <button type="button" data-detail="cert-ai"><svg width="17" height="17"><use href="#i-check"/></svg>3× AWS Certified</button>
       </div>
     </div>
@@ -1107,6 +1124,13 @@ dialog.search::backdrop{background:rgba(11,18,16,.5);backdrop-filter:blur(3px)}
         <span class="hl">The Decision Layer: How Muhammad Zeeshan Is Bringing Clear Rules to AI Fraud Prevention in Digital Payments</span>
         <span class="dek">How explicit, auditable rules between an AI risk score and a payment approval settle uncertain fraud results automatically, with a recorded reason for every decision.</span>
         <span class="acts"><button type="button" class="more" data-detail="press-ibt">Read summary <svg width="15" height="15"><use href="#i-arrow"/></svg></button><a class="link" href="https://www.ibtimes.sg/decision-layer-how-muhammad-zeeshan-bringing-clear-rules-ai-fraud-prevention-digital-payments-96699" target="_blank" rel="noopener">Full article on IBTimes <svg width="14" height="14"><use href="#i-ext"/></svg></a></span>
+      </article>
+      <article class="story rv" data-detail="press-fx" data-tilt="2">
+        <span class="outlet fx" aria-label="Finextra"><b>FX</b><span>Finextra<small>Community · expert opinion</small></span></span>
+        <span class="meta-s"><span>23 October 2026</span><span>Payments</span></span>
+        <span class="hl">Two Authorizations, One Vault: How Tokenization and 3DS2 Protect Card Payments on a Travel Booking</span>
+        <span class="dek">How Zeeshan separates the fraud decision from the card payment, keeps card data in a vault as tokens, and makes 3D Secure 2 the default with a clean fallback.</span>
+        <span class="acts"><button type="button" class="more" data-detail="press-fx">Read summary <svg width="15" height="15"><use href="#i-arrow"/></svg></button><a class="link" href="https://www.finextra.com/blogposting/33269/two-authorizations-one-vault-how-tokenization-and-3ds2-protect-card-payments-on-a-travel-booking" target="_blank" rel="noopener">Full article on Finextra <svg width="14" height="14"><use href="#i-ext"/></svg></a></span>
       </article>
       <article class="story rv" data-detail="press-tb" data-tilt="2">
         <span class="outlet tb" aria-label="TechBullion"><b>TB</b><span>TechBullion<small>Technology</small></span></span>
@@ -1562,6 +1586,21 @@ dialog.search::backdrop{background:rgba(11,18,16,.5);backdrop-filter:blur(3px)}
   <h4>Related</h4>
   <p>The approach is set out in his 2026 papers on trustworthy AI for fraud prevention and policy-based resolution of indeterminate fraud results.</p>
   <p style="margin-top:16px"><a class="btn btn-primary" href="https://www.ibtimes.sg/decision-layer-how-muhammad-zeeshan-bringing-clear-rules-ai-fraud-prevention-digital-payments-96699" target="_blank" rel="noopener">Read the full article <svg width="16" height="16"><use href="#i-ext"/></svg></a></p>
+</template>
+<template id="d-press-fx" data-group="press" data-crumb="Media" data-eyebrow="Finextra · Community expert opinion" data-title="Two Authorizations, One Vault: How Tokenization and 3DS2 Protect Card Payments on a Travel Booking" data-meta="cal|23 October 2026;users|By Nanne Parmar, CEO, Easemoney">
+  <p class="lead">An expert-opinion piece on Finextra that uses Zeeshan’s work on a travel booking platform to show how payment systems can be built to cut card fraud.</p>
+  <h4>What the article covers</h4>
+  <ul>
+    <li><b>Two authorizations, not one.</b> The business first decides whether to trust the order, using a vendor risk score, its own rules and managed lists. Only then is the card payment authorised through the vault, 3D Secure and the processor.</li>
+    <li><b>A clear fraud decision.</b> Uncertain “review” results are settled by policy at checkout instead of a manual queue, and every decision records which score, list or rule produced it.</li>
+    <li><b>Tokenization.</b> Card numbers go straight into a payment vault and become tokens, so the business never holds raw card data and most systems stay out of the strictest PCI DSS scope.</li>
+    <li><b>One card, many suppliers.</b> The vault sends card details directly to each travel supplier (flights, hotels, cars, tours), so the customer enters the card once.</li>
+    <li><b>3D Secure 2 by default.</b> Strong authentication runs wherever the card and gateway support it, with standard processing as a fallback, serving both UK and Irish rules and US checkout.</li>
+    <li><b>Built to grow.</b> Because cards live in the vault, extra gateways can be added as fallbacks without touching fraud rules or asking customers for anything.</li>
+  </ul>
+  <h4>Lessons the article draws</h4>
+  <p>Keep fraud policy and payment security as separate layers, tokenize at the edge, make 3D Secure the default with a clean fallback, measure each step separately, and put people on maintaining lists and rules rather than reviewing single orders.</p>
+  <p style="margin-top:16px"><a class="btn btn-primary" href="https://www.finextra.com/blogposting/33269/two-authorizations-one-vault-how-tokenization-and-3ds2-protect-card-payments-on-a-travel-booking" target="_blank" rel="noopener">Read the full article <svg width="16" height="16"><use href="#i-ext"/></svg></a></p>
 </template>
 <template id="d-press-tb" data-group="press" data-crumb="Media" data-eyebrow="TechBullion · Technology" data-title="Zero Trust Before Launch: How One Lead Engineer Secures a Platform Used by 150,000 Advisors" data-meta="cal|16 October 2026;users|By Abdul Basit">
   <p class="lead">A profile of how Zeeshan designed security into a travel booking platform used by independent advisors in the US, UK and Ireland, rather than adding it after launch.</p>
