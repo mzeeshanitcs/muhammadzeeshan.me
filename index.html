@@ -66,6 +66,10 @@
       "https://linkedin.com/in/m-zeeshan-itcs",
       "https://orcid.org/0009-0000-0837-5518",
       "https://www.credly.com/users/muhammad-zeeshan-cs-it"
+    ],
+    "subjectOf": [
+      {"@type": "NewsArticle", "headline": "The Decision Layer: How Muhammad Zeeshan Is Bringing Clear Rules to AI Fraud Prevention in Digital Payments", "datePublished": "2026-11-26", "publisher": {"@type": "Organization", "name": "International Business Times Singapore"}, "url": "https://www.ibtimes.sg/decision-layer-how-muhammad-zeeshan-bringing-clear-rules-ai-fraud-prevention-digital-payments-96699"},
+      {"@type": "NewsArticle", "headline": "Zero Trust Before Launch: How One Lead Engineer Secures a Platform Used by 150,000 Advisors", "datePublished": "2026-10-16", "publisher": {"@type": "Organization", "name": "TechBullion"}, "url": "https://techbullion.com/zero-trust-before-launch-how-one-lead-engineer-secures-a-platform-used-by-150000-advisors/"}
     ]
   }
 }
@@ -741,6 +745,31 @@ dialog.search::backdrop{background:rgba(11,18,16,.5);backdrop-filter:blur(3px)}
   .portrait-wrap{max-width:470px}
 }
 
+/* ---------- Media / press ---------- */
+.press{display:grid;grid-template-columns:1fr 1fr;gap:0;border-top:1px solid var(--ink)}
+.story{position:relative;display:flex;flex-direction:column;padding:34px 34px 30px 0;border-bottom:1px solid var(--line);transition:background .35s}
+.story+.story{padding-left:34px;padding-right:0;border-left:1px solid var(--line)}
+.story:hover{background:var(--surface)}
+.outlet{display:flex;align-items:center;gap:14px}
+.outlet b{display:grid;place-items:center;width:52px;height:52px;font-family:var(--sans);font-weight:700;font-size:17px;letter-spacing:-.02em;color:#fff;flex:none}
+.outlet.ibt b{background:#C8102E}
+.outlet.tb b{background:#0E3A5C}
+.outlet>span{font-weight:600;font-size:15px;line-height:1.25}
+.outlet small{display:block;font-weight:400;font-size:12.5px;color:var(--muted);margin-top:2px}
+.meta-s{display:flex;gap:16px;margin-top:22px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--terra)}
+.hl{display:block;font-family:var(--serif);font-weight:600;font-size:clamp(24px,2.4vw,31px);line-height:1.18;margin-top:12px;transition:color .3s}
+.story:hover .hl{color:var(--terra)}
+.dek{display:block;color:var(--ink-2);margin-top:14px;flex:1}
+.acts{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 20px;margin-top:24px;padding-top:18px;border-top:1px solid var(--line)}
+.acts .more{display:inline-flex;align-items:center;gap:6px;min-height:44px;font-weight:500;color:var(--ink)}
+.acts .more svg{transition:transform .3s var(--ease)}
+.story:hover .acts .more svg{transform:translateX(3px)}
+.acts .link{font-size:14px}
+@media (max-width:900px){
+  .press{grid-template-columns:1fr}
+  .story,.story+.story{padding:28px 0;border-left:0}
+}
+
 .h3,.p{display:block}
 
 </style>
@@ -787,7 +816,7 @@ dialog.search::backdrop{background:rgba(11,18,16,.5);backdrop-filter:blur(3px)}
   <div class="wrap">
     <a href="#top" class="logo" data-jump aria-label="Muhammad Zeeshan, home"><span class="logo-mark">MZ</span><span class="logo-name">Muhammad Zeeshan<small>AI &amp; Enterprise Software Engineer</small></span></a>
     <nav class="links" id="links" aria-label="Primary">
-      <a href="#about" data-jump>About</a><a href="#experience" data-jump>Experience</a><a href="#projects" data-jump>Projects</a><a href="#impact" data-jump>Impact</a><a href="#research" data-jump>Research</a><a href="#recognition" data-jump>Recognition</a><a href="#speaking" data-jump>Speaking</a><a href="#credentials" data-jump>Credentials</a>
+      <a href="#about" data-jump>About</a><a href="#experience" data-jump>Experience</a><a href="#projects" data-jump>Projects</a><a href="#impact" data-jump>Impact</a><a href="#research" data-jump>Research</a><a href="#recognition" data-jump>Recognition</a><a href="#speaking" data-jump>Speaking</a><a href="#media" data-jump>Media</a><a href="#credentials" data-jump>Credentials</a>
       <span class="ind" id="ind"></span>
     </nav>
     <div class="actions">
@@ -799,7 +828,7 @@ dialog.search::backdrop{background:rgba(11,18,16,.5);backdrop-filter:blur(3px)}
   </div>
 </header>
 <nav class="drawer-nav" id="navDrawer" aria-label="Mobile">
-  <a href="#about" data-jump>About <small>01</small></a><a href="#experience" data-jump>Experience <small>03</small></a><a href="#projects" data-jump>Projects <small>04</small></a><a href="#impact" data-jump>Impact <small>05</small></a><a href="#research" data-jump>Research <small>06</small></a><a href="#recognition" data-jump>Recognition <small>07</small></a><a href="#speaking" data-jump>Speaking <small>08</small></a><a href="#credentials" data-jump>Credentials <small>09</small></a>
+  <a href="#about" data-jump>About <small>01</small></a><a href="#experience" data-jump>Experience <small>03</small></a><a href="#projects" data-jump>Projects <small>04</small></a><a href="#impact" data-jump>Impact <small>05</small></a><a href="#research" data-jump>Research <small>06</small></a><a href="#recognition" data-jump>Recognition <small>07</small></a><a href="#speaking" data-jump>Speaking <small>08</small></a><a href="#media" data-jump>Media <small>09</small></a><a href="#credentials" data-jump>Credentials <small>10</small></a>
   <a href="#contact" data-jump class="btn btn-terra">Get in touch</a>
 </nav>
 
@@ -828,7 +857,7 @@ dialog.search::backdrop{background:rgba(11,18,16,.5);backdrop-filter:blur(3px)}
       <div class="creds anim" style="--d:580ms">
         <button type="button" data-detail="rec-ieee"><svg width="17" height="17"><use href="#i-check"/></svg>IEEE Senior Member</button>
         <button type="button" data-detail="rec-scrs"><svg width="17" height="17"><use href="#i-check"/></svg>SCRS Distinguished Fellow</button>
-        <button type="button" data-detail="cert-pmp"><svg width="17" height="17"><use href="#i-check"/></svg>PMP® Certified</button>
+        <button type="button" data-detail="cert-pmp"><svg width="17" height="17"><use href="#i-check"/></svg>PMP® Certified</button><button type="button" data-detail="press-ibt"><svg width="17" height="17"><use href="#i-check"/></svg>Featured in IBTimes &amp; TechBullion</button>
         <button type="button" data-detail="cert-ai"><svg width="17" height="17"><use href="#i-check"/></svg>3× AWS Certified</button>
       </div>
     </div>
@@ -1067,10 +1096,33 @@ dialog.search::backdrop{background:rgba(11,18,16,.5);backdrop-filter:blur(3px)}
   </div>
 </section>
 
+<!-- ============ MEDIA ============ -->
+<section id="media" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head"><div><span class="label rv">09 <b>/</b> Media</span><h2 class="h2 split">In the <em>press</em></h2></div><p class="rv">Features on Zeeshan’s work in payment security and AI fraud prevention. Select a story for a summary.</p></div>
+    <div class="press">
+      <article class="story rv" data-detail="press-ibt" data-tilt="2">
+        <span class="outlet ibt" aria-label="International Business Times, Singapore edition"><b>IBT</b><span>International Business Times<small>Singapore edition</small></span></span>
+        <span class="meta-s"><span>26 November 2026</span><span>Technology</span></span>
+        <span class="hl">The Decision Layer: How Muhammad Zeeshan Is Bringing Clear Rules to AI Fraud Prevention in Digital Payments</span>
+        <span class="dek">How explicit, auditable rules between an AI risk score and a payment approval settle uncertain fraud results automatically, with a recorded reason for every decision.</span>
+        <span class="acts"><button type="button" class="more" data-detail="press-ibt">Read summary <svg width="15" height="15"><use href="#i-arrow"/></svg></button><a class="link" href="https://www.ibtimes.sg/decision-layer-how-muhammad-zeeshan-bringing-clear-rules-ai-fraud-prevention-digital-payments-96699" target="_blank" rel="noopener">Full article on IBTimes <svg width="14" height="14"><use href="#i-ext"/></svg></a></span>
+      </article>
+      <article class="story rv" data-detail="press-tb" data-tilt="2">
+        <span class="outlet tb" aria-label="TechBullion"><b>TB</b><span>TechBullion<small>Technology</small></span></span>
+        <span class="meta-s"><span>16 October 2026</span><span>Technology</span></span>
+        <span class="hl">Zero Trust Before Launch: How One Lead Engineer Secures a Platform Used by 150,000 Advisors</span>
+        <span class="dek">How security was designed into a travel booking platform from the start: Zero Trust access on AWS, PCI DSS governance, layered perimeter defence and real-time monitoring.</span>
+        <span class="acts"><button type="button" class="more" data-detail="press-tb">Read summary <svg width="15" height="15"><use href="#i-arrow"/></svg></button><a class="link" href="https://techbullion.com/zero-trust-before-launch-how-one-lead-engineer-secures-a-platform-used-by-150000-advisors/" target="_blank" rel="noopener">Full article on TechBullion <svg width="14" height="14"><use href="#i-ext"/></svg></a></span>
+      </article>
+    </div>
+  </div>
+</section>
+
 <!-- ============ CREDENTIALS ============ -->
 <section id="credentials" style="padding-top:0">
   <div class="wrap">
-    <div class="sec-head"><div><span class="label rv">09 <b>/</b> Credentials</span><h2 class="h2 split">Certifications and <em>education</em></h2></div><a href="https://www.credly.com/users/muhammad-zeeshan-cs-it" target="_blank" rel="noopener" class="link rv">Verify on Credly <svg width="15" height="15"><use href="#i-ext"/></svg></a></div>
+    <div class="sec-head"><div><span class="label rv">10 <b>/</b> Credentials</span><h2 class="h2 split">Certifications and <em>education</em></h2></div><a href="https://www.credly.com/users/muhammad-zeeshan-cs-it" target="_blank" rel="noopener" class="link rv">Verify on Credly <svg width="15" height="15"><use href="#i-ext"/></svg></a></div>
     <div class="badges">
       <button type="button" class="badge rv" data-detail="cert-pmp"><span class="bimg" data-tilt="14"><img src="assets/badges/pmp.png" alt="" loading="lazy"></span><b>Project Management Professional (PMP)®</b><span>PMI · 2024</span></button>
       <button type="button" class="badge rv" data-detail="cert-acp"><span class="bimg" data-tilt="14"><img src="assets/badges/pmi-acp.png" alt="" loading="lazy"></span><b>PMI Agile Certified Practitioner (PMI-ACP)®</b><span>PMI · 2024</span></button>
@@ -1095,7 +1147,7 @@ dialog.search::backdrop{background:rgba(11,18,16,.5);backdrop-filter:blur(3px)}
 <!-- ============ CONTACT ============ -->
 <section id="contact" class="contact-sec">
   <div class="wrap">
-    <div class="sec-head"><div><span class="label rv">10 <b>/</b> Contact</span><h2 class="h2 split">Work with <em>Muhammad Zeeshan</em></h2></div><p class="rv">For keynote invitations, peer review, advisory work or engineering leadership roles.</p></div>
+    <div class="sec-head"><div><span class="label rv">11 <b>/</b> Contact</span><h2 class="h2 split">Work with <em>Muhammad Zeeshan</em></h2></div><p class="rv">For keynote invitations, peer review, advisory work or engineering leadership roles.</p></div>
     <div class="contact">
       <div class="rv">
         <div class="ch"><span class="ic"><svg width="20" height="20"><use href="#i-mail"/></svg></span><div><b>Email</b><span><a href="mailto:m.zeeshan.itcs@gmail.com">m.zeeshan.itcs@gmail.com</a></span></div></div>
@@ -1132,7 +1184,7 @@ dialog.search::backdrop{background:rgba(11,18,16,.5);backdrop-filter:blur(3px)}
     <div class="f-top">
       <div><a href="#top" data-jump class="logo"><span class="logo-mark">MZ</span><span class="logo-name">Muhammad Zeeshan<small>AI &amp; Enterprise Software Engineer</small></span></a><p style="margin-top:18px;max-width:34ch">Technical Manager building enterprise platforms, AI automation and cloud infrastructure.</p></div>
       <div><h4>Profile</h4><a href="#about" data-jump>About</a><a href="#experience" data-jump>Experience</a><a href="#projects" data-jump>Projects</a><a href="#impact" data-jump>Impact</a></div>
-      <div><h4>Scholarship</h4><a href="#research" data-jump>Research</a><a href="#recognition" data-jump>Recognition</a><a href="#speaking" data-jump>Speaking</a><a href="#credentials" data-jump>Credentials</a></div>
+      <div><h4>Scholarship</h4><a href="#research" data-jump>Research</a><a href="#recognition" data-jump>Recognition</a><a href="#speaking" data-jump>Speaking</a><a href="#media" data-jump>Media</a><a href="#credentials" data-jump>Credentials</a></div>
       <div><h4>Elsewhere</h4><a href="https://linkedin.com/in/m-zeeshan-itcs" target="_blank" rel="noopener">LinkedIn</a><a href="https://orcid.org/0009-0000-0837-5518" target="_blank" rel="noopener">ORCID</a><a href="https://www.credly.com/users/muhammad-zeeshan-cs-it" target="_blank" rel="noopener">Credly</a></div>
     </div>
     <div class="f-big" aria-hidden="true" data-speed="0.08">Muhammad Zeeshan</div>
@@ -1495,6 +1547,36 @@ dialog.search::backdrop{background:rgba(11,18,16,.5);backdrop-filter:blur(3px)}
 <template id="d-edu-ssc" data-group="edu" data-crumb="Education" data-eyebrow="Apr 2006 – May 2008" data-title="Secondary School Certificate (SSC)" data-meta="scholar|Angelic Public High School;pin|Jauharabad, Pakistan">
   <p class="lead">Secondary education completed at Angelic Public High School.</p>
 </template>
+
+<!-- Media -->
+<template id="d-press-ibt" data-group="press" data-crumb="Media" data-eyebrow="International Business Times · Singapore edition" data-title="The Decision Layer: How Muhammad Zeeshan Is Bringing Clear Rules to AI Fraud Prevention in Digital Payments" data-meta="cal|26 November 2026;book|Technology">
+  <p class="lead">A feature on Zeeshan’s work on the “decision layer”: the explicit rules that sit between an AI fraud risk score and the approval of a payment.</p>
+  <h4>What the article covers</h4>
+  <ul>
+    <li>Zeeshan builds rules, settings and orchestration on top of a fraud-scoring service, rather than the machine-learning model itself.</li>
+    <li>For uncertain fraud results, separate rules use signals the business already trusts, such as known accounts, devices and payment tokens, to settle orders automatically and record the reason for each decision.</li>
+    <li>Customer and order checks are kept separate from payment checks, with card data held as vault tokens and 3-D Secure 2 used where supported.</li>
+    <li>The same controls extend beyond checkout to commission payouts, supplier payments and changes to supplier bank details.</li>
+    <li>It notes his research, IEEE Senior Membership, SCRS Fellowship, peer-review and programme-committee work, and his keynote and session chair role at SCIS 2026.</li>
+  </ul>
+  <h4>Related</h4>
+  <p>The approach is set out in his 2026 papers on trustworthy AI for fraud prevention and policy-based resolution of indeterminate fraud results.</p>
+  <p style="margin-top:16px"><a class="btn btn-primary" href="https://www.ibtimes.sg/decision-layer-how-muhammad-zeeshan-bringing-clear-rules-ai-fraud-prevention-digital-payments-96699" target="_blank" rel="noopener">Read the full article <svg width="16" height="16"><use href="#i-ext"/></svg></a></p>
+</template>
+<template id="d-press-tb" data-group="press" data-crumb="Media" data-eyebrow="TechBullion · Technology" data-title="Zero Trust Before Launch: How One Lead Engineer Secures a Platform Used by 150,000 Advisors" data-meta="cal|16 October 2026;users|By Abdul Basit">
+  <p class="lead">A profile of how Zeeshan designed security into a travel booking platform used by independent advisors in the US, UK and Ireland, rather than adding it after launch.</p>
+  <h4>What the article covers</h4>
+  <ul>
+    <li>A Zero Trust access model built on AWS IAM, where every request is checked.</li>
+    <li>Security, PCI DSS compliance, accessibility and penetration-testing requirements written into the booking-engine rebuild alongside its features.</li>
+    <li>Layered defences: payment-data governance under PCI DSS, AWS Shield with a web application firewall, real-time monitoring in CloudWatch and automated vulnerability checks.</li>
+    <li>3D Secure 2 by default for card payments, with a written rule layer between the vendor fraud score and authorisation so every decision can be traced.</li>
+    <li>His responsibilities for deployment, disaster recovery and compliance, and his investigation of escalated insider-threat incidents.</li>
+  </ul>
+  <h4>Also mentioned</h4>
+  <p>His AWS certifications, IEEE Senior Membership, peer-review work, the SCIS 2026 keynote and his next focus on secure AI automation, including the itinerary builder.</p>
+  <p style="margin-top:16px"><a class="btn btn-primary" href="https://techbullion.com/zero-trust-before-launch-how-one-lead-engineer-secures-a-platform-used-by-150000-advisors/" target="_blank" rel="noopener">Read the full article <svg width="16" height="16"><use href="#i-ext"/></svg></a></p>
+</template>
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js" defer></script>
@@ -1821,12 +1903,12 @@ addEventListener('DOMContentLoaded',function(){
      Smart search
      ========================================================= */
   const searchDlg=$('#search'), sInput=$('#sInput'), sRes=$('#sResults'), sFil=$('#sFilters');
-  const groupName={bio:'About',exp:'Expertise',job:'Experience',prj:'Projects',rev:'Research',pub:'Research',rec:'Recognition',spk:'Speaking',cert:'Credentials',edu:'Education'};
+  const groupName={bio:'About',exp:'Expertise',job:'Experience',prj:'Projects',rev:'Research',pub:'Research',rec:'Recognition',spk:'Speaking',cert:'Credentials',edu:'Education',press:'Media'};
   const sections=[{id:'#about',t:'About Muhammad Zeeshan',g:'Sections'},{id:'#impact',t:'Impact dashboard',g:'Sections'},{id:'#projects',t:'All projects',g:'Sections'},{id:'#credentials',t:'Certifications and education',g:'Sections'},{id:'#contact',t:'Contact and enquiry form',g:'Sections'}];
   const idx=$$('#details template').map(t=>{const d=document.createElement('div');d.append(t.content.cloneNode(true));
     const tx=document.createElement('div');tx.innerHTML=t.dataset.title||'';
     return {id:t.id.slice(2),t:tx.textContent,e:t.dataset.eyebrow||'',g:groupName[t.dataset.group]||'Other',logo:t.dataset.logo||'',body:d.textContent.replace(/\s+/g,' ').toLowerCase()};});
-  const filters=['All','Experience','Projects','Expertise','Research','Recognition','Speaking','Credentials','Education'];
+  const filters=['All','Experience','Projects','Expertise','Research','Media','Recognition','Speaking','Credentials','Education'];
   let fSel='All', sel=0, shown=[];
   sFil.innerHTML=filters.map(f=>'<button type="button" aria-pressed="'+(f==='All')+'" data-f="'+f+'">'+f+'</button>').join('');
   sFil.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;fSel=b.dataset.f;$$('button',sFil).forEach(x=>x.setAttribute('aria-pressed',x===b));runSearch();sInput.focus();});
@@ -1841,7 +1923,7 @@ addEventListener('DOMContentLoaded',function(){
     let list=[];
     if(!terms.length){
       const rec=recent.map(id=>idx.find(x=>x.id===id)).filter(Boolean).filter(x=>fSel==='All'||x.g===fSel).slice(0,4);
-      const sug=['cert-pmp','rec-ieee','prj-com','spk-scis','job-mmm','rev'].map(id=>idx.find(x=>x.id===id)).filter(x=>x&&rec.indexOf(x)<0&&(fSel==='All'||x.g===fSel));
+      const sug=['press-ibt','cert-pmp','rec-ieee','prj-com','spk-scis','job-mmm'].map(id=>idx.find(x=>x.id===id)).filter(x=>x&&rec.indexOf(x)<0&&(fSel==='All'||x.g===fSel));
       const groups=[]; if(rec.length) groups.push(['Recently viewed',rec]); groups.push(['Suggested',fSel==='All'?sug:idx.filter(x=>x.g===fSel)]);
       shown=[]; let html='';
       groups.forEach(([g,arr])=>{if(!arr.length)return;html+='<li class="s-group" role="presentation">'+g+'</li>';arr.forEach(it=>{html+=itemHTML(it,shown.length,[]);shown.push(it);});});
