@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found | Muhammad Zeeshan</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#173A31">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  @view-transition{navigation:auto}
+  *{box-sizing:border-box;margin:0;padding:0}
+  :root{--forest:#173A31;--ivory:#F4EEE3;--muted:#BFCDC4;--ochre:#C99A3A;--terra:#B54F2B}
+  body{min-height:100vh;min-height:100dvh;display:grid;place-items:center;background:var(--forest);color:var(--ivory);font-family:"Inter",system-ui,sans-serif;padding:32px 20px;text-align:center;overflow:hidden}
+  .rings{position:fixed;inset:0;display:grid;place-items:center;pointer-events:none;opacity:.14;color:var(--ochre)}
+  .rings svg{width:min(130vw,1100px);height:auto;animation:turn 120s linear infinite}
+  @keyframes turn{to{transform:rotate(360deg)}}
+  main{position:relative;max-width:520px}
+  .code{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(110px,24vw,190px);line-height:.85;letter-spacing:-.03em;color:transparent;-webkit-text-stroke:1px rgba(244,238,227,.5)}
+  .code em{font-style:italic;color:var(--terra);-webkit-text-stroke:0}
+  .label{display:inline-flex;align-items:center;gap:12px;margin-top:28px;font-size:12px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--ochre)}
+  .label::before,.label::after{content:"";width:24px;height:1px;background:currentColor}
+  h1{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:clamp(32px,5vw,44px);line-height:1.1;margin:14px 0 12px}
+  p{color:var(--muted);line-height:1.7}
+  .links{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:32px}
+  a{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;text-decoration:none;font-weight:500;font-size:15px;transition:background .25s,color .25s,border-color .25s}
+  .primary{background:var(--terra);color:#fff}
+  .primary:hover{background:#953F20}
+  .ghost{border:1px solid rgba(244,238,227,.4);color:var(--ivory)}
+  .ghost:hover{background:var(--ivory);color:var(--forest)}
+  a:focus-visible{outline:2px solid var(--ochre);outline-offset:3px}
+  @media (prefers-reduced-motion:reduce){.rings svg{animation:none}}
+</style>
+</head>
+<body>
+  <div class="rings" aria-hidden="true">
+    <svg viewBox="0 0 600 600" fill="none" stroke="currentColor"><g transform="translate(300 300)"><ellipse rx="280" ry="210" transform="rotate(-18)"/><ellipse rx="230" ry="170" transform="rotate(-10)"/><ellipse rx="180" ry="130" transform="rotate(-2)"/><ellipse rx="130" ry="92" transform="rotate(6)"/><ellipse rx="80" ry="56" transform="rotate(14)"/><ellipse rx="34" ry="24" transform="rotate(22)"/></g></svg>
+  </div>
+  <main>
+    <div class="code" aria-hidden="true">4<em>0</em>4</div>
+    <span class="label">Page not found</span>
+    <h1>This page has moved, or never existed</h1>
+    <p>The link may be out of date. Everything about Muhammad Zeeshan is on the main profile: experience, projects, research and credentials.</p>
+    <div class="links">
+      <a class="primary" href="/">Back to the profile &rarr;</a>
+      <a class="ghost" href="/#contact">Contact</a>
+    </div>
+  </main>
+</body>
+</html>
